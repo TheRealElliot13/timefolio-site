@@ -56,3 +56,22 @@ figcaption { color: var(--muted); text-align: center; font-size: .86rem; margin-
   :root { color-scheme: dark; --paper: #191d19; --ink: #eef1e9; --muted: #b9c7b8; --green: #add7b5; --line: #404c41; --tint: #242f26; }
   .button, .button:hover { color: #162b1c; background: var(--green); }
 }
+
+.product-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.6rem, 4vw, 3rem);
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  margin-top: 1.5rem;
+  padding: clamp(.8rem, 4vw, 2.2rem);
+}
+.product-gallery figure { margin: 0; }
+.product-gallery img {
+  width: auto;
+  height: auto;
+  max-height: 34rem;
+  margin-inline: auto;
+}
+.product img { height: auto; border-radius: 0; box-shadow: none; }
