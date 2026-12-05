@@ -10,32 +10,51 @@
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="bar">
-    <a class="brand" href="./">Timefolio</a>
+    <a class="brand" href="index.html">Timefolio</a>
     <nav aria-label="Site navigation">
-      <a href="./privacy/">Privacy Policy</a>
-      <a href="./terms/">Terms of Service</a>
-      <a href="./support/">Help &amp; Support</a>
-      <a href="./feedback/">Feedback</a>
-      <a href=".././" hreflang="zh-Hans">简体中文</a>
+      <a href="./privacy/index.html">Privacy Policy</a>
+      <a href="./terms/index.html">Terms of Service</a>
+      <a href="./support/index.html">Help &amp; Support</a>
+      <a href="./feedback/index.html">Feedback</a>
+      <a href="../index.html" hreflang="zh-Hans">简体中文</a>
     </nav>
   </header>
   <main id="content">
     <section class="hero">
-      <div><img class="icon" src="../assets/timefolio.png" width="72" height="72" alt=""><h1>See time your way.</h1><p>Timefolio is a personal time journal for iPhone and iPad. Bring your calendar, milestones, and creative work together.</p></div>
+      <div><img class="icon" src="../assets/timefolio.png" width="72" height="72" alt=""><h1>See time your way.</h1><p>Timefolio is a personal time journal for iPhone and iPad. Bring your calendar, milestones, and creative work together.</p>
+        <nav class="product-nav" aria-label="Explore Timefolio"><a href="#calendar">Calendar</a><a href="#progress">Progress</a><a href="#studio">Studio</a></nav>
+      </div>
       <figure class="product"><img src="../assets/studio-device.png" width="639" height="1300" alt="Timefolio dot-grid design studio"><figcaption>Design Studio</figcaption></figure>
     </section>
-    <section class="features"><h2>Inside Timefolio</h2>
-      <ul>
-        <li><h3>Plan your days</h3><p>Switch between year, month, week, and day views for events, reminders, and important dates.</p></li>
-        <li><h3>Keep time in view</h3><p>Track custom periods and countdowns on your Home Screen or Lock Screen.</p></li>
-        <li><h3>Make time your own</h3><p>Design calendars, posters, and wallpapers on a dot-grid canvas. Export as PNG, PDF, or SVG.</p></li>
-      </ul>
-      <div class="product-gallery">
-      <figure><img src="../assets/calendar-device.png" width="639" height="1300" loading="lazy" alt="Calendar"><figcaption>Calendar</figcaption></figure>
-      <figure><img src="../assets/progress-device.png" width="639" height="1300" loading="lazy" alt="Progress"><figcaption>Progress</figcaption></figure>
-      </div>
-    </section>
+    <div class="feature-stories">
+      <section class="feature feature-calendar" id="calendar" aria-labelledby="calendar-title">
+        <div class="feature-copy"><h2 id="calendar-title">Calendar</h2><p class="feature-headline">See the month around each day.</p><p>Switch between year, month, week, and day views for system events, reminders, and important dates.</p></div>
+        <figure class="feature-image"><img src="../assets/calendar-device.png" width="639" height="1300" loading="lazy" alt="Calendar month view with an agenda for the selected date"><figcaption>Calendar</figcaption></figure>
+      </section>
+      <section class="feature feature-progress" id="progress" aria-labelledby="progress-title">
+        <div class="feature-copy"><h2 id="progress-title">Progress</h2><p class="feature-headline">See how far you’ve come.</p><p>See how much of the year, month, or day has passed. Track custom periods and countdowns, and add them to your Home or Lock Screen.</p></div>
+        <figure class="feature-image"><img src="../assets/progress-device.png" width="639" height="1300" loading="lazy" alt="Progress screen with a year dot grid and shorter time periods"><figcaption>Progress</figcaption></figure>
+      </section>
+      <section class="studio" id="studio" aria-labelledby="studio-title">
+        <header class="feature-copy"><h2 id="studio-title">Studio</h2><p class="feature-headline">Turn time into something you made.</p><p>Start with a template, turn a month into a poster, or fit the year onto your Lock Screen. Adjust dot shapes and colors, then export in PNG, PDF, or SVG.</p></header>
+        <div class="studio-step">
+          <h3>Choose a starting point</h3><p>Pick a template and design at the scale you want to see.</p>
+          <div class="studio-shots studio-examples">
+            <figure><img src="../assets/studio-templates.png" width="639" height="1300" loading="lazy" alt="New design screen with Folio Grid, week flow, and month poster templates"><figcaption>Template library</figcaption></figure>
+            <figure><img src="../assets/studio-month.png" width="639" height="1300" loading="lazy" alt="Dark January poster with dates laid out in blue circles"><figcaption>Month poster</figcaption></figure>
+            <figure><img src="../assets/studio-wallpaper.png" width="639" height="1300" loading="lazy" alt="Lock Screen canvas with the time above a vertical grid of colorful dots"><figcaption>Lock Screen wallpaper</figcaption></figure>
+          </div>
+        </div>
+        <div class="studio-step studio-edit">
+          <div><h3>Make it yours</h3><p>Change the dot shapes and colors to give the same calendar a different look.</p></div>
+          <div class="studio-shots">
+            <figure><img src="../assets/studio-shapes.png" width="639" height="1300" loading="lazy" alt="Studio canvas and date panel with several dot shapes to choose from"><figcaption>Dot shapes and date display</figcaption></figure>
+            <figure><img src="../assets/studio-colors.png" width="639" height="1300" loading="lazy" alt="Studio canvas and color panel showing a multicolor dot grid and palettes"><figcaption>Colors and gradients</figcaption></figure>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="foot"><span>Timefolio</span><a href="./feedback/">Feedback</a></footer>
+  <footer class="foot"><span>Timefolio</span><a href="./feedback/index.html">Feedback</a></footer>
 </body>
 </html>

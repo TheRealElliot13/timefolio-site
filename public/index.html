@@ -10,32 +10,51 @@
 <body>
   <a class="skip" href="#content">跳至主要内容</a>
   <header class="bar">
-    <a class="brand" href="./">Timefolio</a>
+    <a class="brand" href="index.html">Timefolio</a>
     <nav aria-label="网站导航">
-      <a href="./privacy/">隐私政策</a>
-      <a href="./terms/">服务条款</a>
-      <a href="./support/">帮助与支持</a>
-      <a href="./feedback/">意见与建议</a>
-      <a href="en/./" hreflang="en">English</a>
+      <a href="./privacy/index.html">隐私政策</a>
+      <a href="./terms/index.html">服务条款</a>
+      <a href="./support/index.html">帮助与支持</a>
+      <a href="./feedback/index.html">意见与建议</a>
+      <a href="en/index.html" hreflang="en">English</a>
     </nav>
   </header>
   <main id="content">
     <section class="hero">
-      <div><img class="icon" src="assets/timefolio.png" width="72" height="72" alt=""><h1>把时间排成你喜欢的样子。</h1><p>Timefolio 是为 iPhone 和 iPad 设计的时间手册。把日程、重要日期和创作放在一起，用自己的节奏理解一年。</p></div>
+      <div><img class="icon" src="assets/timefolio.png" width="72" height="72" alt=""><h1>把时间排成你喜欢的样子。</h1><p>Timefolio 是为 iPhone 和 iPad 设计的时间手册。把日程、重要日期和创作放在一起，用自己的节奏理解一年。</p>
+        <nav class="product-nav" aria-label="探索 Timefolio"><a href="#calendar">日历</a><a href="#progress">进度</a><a href="#studio">创作</a></nav>
+      </div>
       <figure class="product"><img src="assets/studio-device.png" width="639" height="1300" alt="Timefolio 点阵设计室界面"><figcaption>设计室</figcaption></figure>
     </section>
-    <section class="features"><h2>在 Timefolio 里</h2>
-      <ul>
-        <li><h3>整理日程</h3><p>从年、月、周、日查看日历，管理日程、提醒事项和重要日期。</p></li>
-        <li><h3>看见进度</h3><p>追踪自定义周期和倒数日，把重要进度放到主屏幕或锁屏。</p></li>
-        <li><h3>设计自己的时间</h3><p>用点阵画布制作年历、海报与壁纸，导出 PNG、PDF 或 SVG。</p></li>
-      </ul>
-      <div class="product-gallery">
-      <figure><img src="assets/calendar-device.png" width="639" height="1300" loading="lazy" alt="日历"><figcaption>日历</figcaption></figure>
-      <figure><img src="assets/progress-device.png" width="639" height="1300" loading="lazy" alt="进度"><figcaption>进度</figcaption></figure>
-      </div>
-    </section>
+    <div class="feature-stories">
+      <section class="feature feature-calendar" id="calendar" aria-labelledby="calendar-title">
+        <div class="feature-copy"><h2 id="calendar-title">日历</h2><p class="feature-headline">把日程放回一个月里。</p><p>从年、月、周、日查看日历，把系统日程、提醒事项和重要日期放在同一处。</p></div>
+        <figure class="feature-image"><img src="assets/calendar-device.png" width="639" height="1300" loading="lazy" alt="日历月视图，显示日期和所选当天的日程区域"><figcaption>日历</figcaption></figure>
+      </section>
+      <section class="feature feature-progress" id="progress" aria-labelledby="progress-title">
+        <div class="feature-copy"><h2 id="progress-title">进度</h2><p class="feature-headline">看见已经走过的时间。</p><p>用点阵和进度图查看今年、这个月或今天。也能追踪自定义周期和倒数，并把它们放到主屏幕或锁屏。</p></div>
+        <figure class="feature-image"><img src="assets/progress-device.png" width="639" height="1300" loading="lazy" alt="进度页，显示年度点阵以及本日、本月等进度"><figcaption>进度</figcaption></figure>
+      </section>
+      <section class="studio" id="studio" aria-labelledby="studio-title">
+        <header class="feature-copy"><h2 id="studio-title">创作</h2><p class="feature-headline">把时间做成一件作品。</p><p>从模板起步，把一月做成海报，或把一年的进度排进锁屏。调整点形和配色后，可以导出 PNG、PDF 或 SVG。</p></header>
+        <div class="studio-step">
+          <h3>选一种起点</h3><p>从模板库挑选布局，按你想看的尺度设计。</p>
+          <div class="studio-shots studio-examples">
+            <figure><img src="assets/studio-templates.png" width="639" height="1300" loading="lazy" alt="新建作品列表，显示 Folio Grid、周流和月历海报等模板"><figcaption>模板库</figcaption></figure>
+            <figure><img src="assets/studio-month.png" width="639" height="1300" loading="lazy" alt="深色一月海报，日期排列为蓝色圆点"><figcaption>月历海报</figcaption></figure>
+            <figure><img src="assets/studio-wallpaper.png" width="639" height="1300" loading="lazy" alt="锁屏画布，时间下方有纵向排列的彩色年度点阵"><figcaption>锁屏壁纸</figcaption></figure>
+          </div>
+        </div>
+        <div class="studio-step studio-edit">
+          <div><h3>调整细节</h3><p>在画布上切换点形和配色，同一种日期结构也能有不同的视觉节奏。</p></div>
+          <div class="studio-shots">
+            <figure><img src="assets/studio-shapes.png" width="639" height="1300" loading="lazy" alt="创作画布和日期设置面板，提供多种点形选择"><figcaption>点形与日期显示</figcaption></figure>
+            <figure><img src="assets/studio-colors.png" width="639" height="1300" loading="lazy" alt="创作画布和颜色面板，展示彩色点阵与色板"><figcaption>配色与渐变</figcaption></figure>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="foot"><span>Timefolio</span><a href="./feedback/">意见与建议</a></footer>
+  <footer class="foot"><span>Timefolio</span><a href="./feedback/index.html">意见与建议</a></footer>
 </body>
 </html>
